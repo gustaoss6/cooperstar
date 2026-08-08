@@ -1,0 +1,38 @@
+# dependências
+/node_modules
+/.pnp
+.pnp.js
+
+# testes
+/coverage
+
+# next.js build outputs
+/.next/
+/out/
+/build
+
+# logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# variáveis de ambiente locais
+.env
+.env.local
+.env*.local
+
+# arquivos temporários de compilação
+*.tsbuildinfo
+next-env.d.ts
+
+# arquivos do sistema operacional e IDEs
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
